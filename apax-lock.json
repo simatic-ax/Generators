@@ -16,7 +16,7 @@
       "@ax-as/axunit-mocking": "^10.0.136"
     },
     "catalogs": {
-      "@ax-as/s7-catalog": "2610.1.0"
+      "@ax-as/s7-catalog": "2610.2.0"
     }
   },
   "packages": {
@@ -429,9 +429,9 @@
     },
     "@ax-as/s7-sdk": {
       "name": "@ax-as/s7-sdk",
-      "version": "2610.1.0",
-      "integrity": "sha512-AbPE89JHkYhyh3vAj/28t91ZKu/dJo210Wu9RhmQV3LExbukOjq5J0pbhZkGXwrWV7xdaq6lwBko1KqI2w+Zaw==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax-as/s7-sdk/-/s7-sdk-2610.1.0.tgz",
+      "version": "2610.2.0",
+      "integrity": "sha512-1Kz7E2WYQwj7Zke65lOaboE0Qu5ORtk/4WUwTodEaufzYUrq0WZcSTYm8rpJj6m1BbUUHGdjALXcsKXfox/NKw==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax-as/s7-sdk/-/s7-sdk-2610.2.0.tgz",
       "dependencies": {
         "@ax-as/axunit": "10.0.142",
         "@ax-as/debug-st-ls-plugin": "2.0.72",
@@ -460,8 +460,8 @@
         "@ax-as/stc": "12.1.165",
         "@ax-as/target-llvm": "12.1.165",
         "@ax-as/trace-st-ls-plugin": "2.0.0",
-        "@ax-as/xlad-ls-contrib": "2.0.0",
-        "@ax-as/xlad-service": "2.1.0"
+        "@ax-as/xlad-ls-contrib": "2.1.0",
+        "@ax-as/xlad-service": "2.2.0"
       }
     },
     "@ax-as/s7-sld": {
@@ -727,16 +727,16 @@
     },
     "@ax-as/xlad-ls-contrib": {
       "name": "@ax-as/xlad-ls-contrib",
-      "version": "2.0.0",
-      "integrity": "sha512-fpe0qTAs0H3VAB0RM2SKsaTrkPwJZips+HREd2ZNFJnDqRNfMwFvXn36GCyvxV5kCBImIZOAeTX1JCsymPN+TA==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax-as/xlad-ls-contrib/-/xlad-ls-contrib-2.0.0.tgz",
+      "version": "2.1.0",
+      "integrity": "sha512-ZcPGJhaK5mcCCVjGc8sLfXDdhZWF3+3AS+oF2KX+DRxovXzytZdv5Xv6Ptkeq5xU1G+fOGpO2ZhZ7wpFddsERg==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax-as/xlad-ls-contrib/-/xlad-ls-contrib-2.1.0.tgz",
       "dependencies": {}
     },
     "@ax-as/xlad-service": {
       "name": "@ax-as/xlad-service",
-      "version": "2.1.0",
-      "integrity": "sha512-fpYDEbz8e9SLlNLEE/OaUVZ+HyPwlMurzTleQIkOE35vgOmIXwflFBUcQxnWnuQbF2JH+VnBVj+1nVDazQUosw==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax-as/xlad-service/-/xlad-service-2.1.0.tgz",
+      "version": "2.2.0",
+      "integrity": "sha512-cKE1FXJSyrmANRzILXAI83yUfldnqSOcBkUIK/byghyjmcCnUQChs2eMMaxmo9a8N6DT0GsWTqK5BfgAGbY5/g==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax-as/xlad-service/-/xlad-service-2.2.0.tgz",
       "dependencies": {}
     },
     "@simatic-ax/io": {
@@ -761,9 +761,9 @@
   "catalogs": {
     "@ax-as/s7-catalog": {
       "name": "@ax-as/s7-catalog",
-      "version": "2610.1.0",
-      "integrity": "sha512-ImvKDyODr1KMVyLRlLMfX6OlzY5LRJRsTdUwJmO9XcQcJeLS7W1h6wSCs1BEuMrgkWCK1RXz/S5Yp2FE1vJ2Uw==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax-as/s7-catalog/-/s7-catalog-2610.1.0.tgz",
+      "version": "2610.2.0",
+      "integrity": "sha512-8N7Gs24nBan4RA8a48tdY4CAFcgMYxajyb4gTKJ0tDbxw9Q0sxxJkA5MxgZOsxOyMbUPT7jf9JCs1j5YbfEGRA==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax-as/s7-catalog/-/s7-catalog-2610.2.0.tgz",
       "dependencies": {},
       "catalogDependencies": {
         "@ax-as/axunit": "10.0.142",
@@ -835,13 +835,13 @@
         "@ax-as/target-llvm": "12.1.165",
         "@ax-as/tia2st": "5.0.17",
         "@ax-as/trace-st-ls-plugin": "2.0.0",
-        "@ax-as/xlad-ls-contrib": "2.0.0",
-        "@ax-as/xlad-service": "2.1.0",
+        "@ax-as/xlad-ls-contrib": "2.1.0",
+        "@ax-as/xlad-service": "2.2.0",
         "@ax-mc/s7-motioncontrol-v10-lib": "11.0.27",
         "@ax-mc/s7-motioncontrol-v7-lib": "11.0.27",
         "@ax-mc/s7-motioncontrol-v8-lib": "11.0.27",
         "@ax-mc/s7-motioncontrol-v9-lib": "11.0.27",
-        "@ax-as/s7-sdk": "2610.1.0"
+        "@ax-as/s7-sdk": "2610.2.0"
       },
       "denylist": [
         "@ax-as/iectl",
@@ -856,6 +856,7 @@
         "@ax-mc/s7-axisctrl-v8-mocking-lib",
         "@ax-mc/s7-axisctrl-v9-lib",
         "@ax-mc/s7-axisctrl-v9-mocking-lib",
+        "@ax/automation-whisperer",
         "@ax/ax2tia",
         "@ax/axunitst",
         "@ax/certificate-management",
@@ -878,18 +879,6 @@
         "@ax/plcopen-xml",
         "@ax/sdb",
         "@ax/sdk",
-        "@ax/simatic-1500-motioncontrol-native-v5",
-        "@ax/simatic-1500-motioncontrol-native-v6",
-        "@ax/simatic-1500-motioncontrol-native-v7",
-        "@ax/simatic-1500-motioncontrol-native-v8",
-        "@ax/simatic-1500-motioncontrol-native-v9",
-        "@ax/simatic-1500-motioncontrol-v7",
-        "@ax/simatic-1500-motioncontrol-v7-mocking",
-        "@ax/simatic-1500-motioncontrol-v8",
-        "@ax/simatic-1500-motioncontrol-v8-mocking",
-        "@ax/simatic-1500-motioncontrol-v9",
-        "@ax/simatic-1500-motioncontrol-v9-mocking",
-        "@ax/simatic-1500-tasks",
         "@ax/simatic-alarming",
         "@ax/simatic-ax",
         "@ax/simatic-clocks",
